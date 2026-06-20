@@ -1,5 +1,5 @@
 
-Hi, I'm Om — a 3rd-year Computer Science student passionate about building AI systems that solve real production failures: hallucination, context bloat, and brittle memory pipelines. I focus on agentic automation, LLM fine-tuning, and persistent memory architectures.
+Hi, I'm Om — a 4th-year Computer Science student passionate about building AI systems that solve real production failures: hallucination, context bloat, and brittle memory pipelines. I focus on agentic automation, LLM fine-tuning, and persistent memory architectures.
 
 📍 Indian Institute of Information Technology (IIIT), Nagpur — B.Tech CSE, Expected May 2027
 📩 omnawale160@gmail.com
