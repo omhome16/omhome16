@@ -2,16 +2,12 @@
 
 <img src="assets/hero.svg" alt="Om Nawale, agentic AI engineer. A dithered ringed planet beside the name." width="100%">
 
-<img src="assets/stats.svg" alt="125 offline eval tests, an 8-stage LangGraph pipeline, about 1 second cached repeat runs, 1.00 faithfulness on a 4-question Metis golden set." width="100%">
-
 </div>
 
 ```text
 om@nagpur ~ % cat now.txt
 
-  building    Sage AI at Indian School of Founders: an 8-stage LangGraph
-              pipeline that grades startup ideas by evidence, with every
-              claim linked to a retrieved source
+  building    Biyoo - Autonomous multi-bot workspace
   studying    B.Tech CSE at IIIT Nagpur, class of 2027
   exploring   agent memory, hybrid retrieval, evals that catch regressions
 ```
