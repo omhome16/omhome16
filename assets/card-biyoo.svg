@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 290" width="480" height="290" role="img" aria-labelledby="t d"><title id="t">Biyoo</title><desc id="d">one line about Biyoo goes here. edit PROJECTS in tools/build_assets.py</desc><style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 290" width="480" height="290" role="img" aria-labelledby="t d"><title id="t">Biyoo</title><desc id="d">Autonomous multibot workspace</desc><style>
 text{font-family:'SF Mono','JetBrains Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace}
 .a1{animation:br 5s ease-in-out infinite}
 .a2{animation:br 7s ease-in-out -2s infinite}
