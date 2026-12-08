@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero.svg" alt="OM NAWALE // AGENTIC AI ENGINEER" width="100%" />
+  <img src="banner.svg" alt="OM NAWALE // AGENTIC AI ENGINEER" width="100%" />
 </div>
 
 <br/>
